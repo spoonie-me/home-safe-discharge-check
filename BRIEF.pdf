@@ -1,0 +1,64 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 3677 >>
+stream
+0.070 0.230 0.290 rg BT /F2 23 Tf 48 744 Td (HOME SAFE?) Tj ET
+0.270 0.330 0.410 rg BT /F1 11 Tf 48 724 Td (Will the discharge plan work at home?) Tj ET
+0.070 0.490 0.470 rg BT /F2 9.4 Tf 48 696 Td (THE PROBLEM) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 682 Td (A discharge plan can be medically complete and still fail at the front door: no ride, inaccessible) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 670.6 Td (stairs, late equipment, unavailable caregiver, or a follow-up visit the person cannot reach. Patients,) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 659.2 Td (caregivers, and care teams need a quick way to surface these practical gaps together.) Tj ET
+0.070 0.490 0.470 rg BT /F2 9.4 Tf 48 641.8000000000001 Td (WHAT IT DOES) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 627.8000000000001 Td (Home Safe? compares discharge notes with a person's stated home needs. It organizes six logistics -) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 616.4000000000001 Td (transport, home access, equipment, caregiver, food, and follow-up - then drafts source-grounded) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 605.0000000000001 Td (questions and separates explicit next steps by patient, caregiver, and care team. Missing details stay) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 593.6000000000001 Td (marked not stated; conflicts stay visible for discussion.) Tj ET
+0.070 0.490 0.470 rg BT /F2 9.4 Tf 48 576.2000000000002 Td (HOW IT WORKS LOCALLY) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 562.2000000000002 Td (Perplexity Portable Computer is the harness. A local PPLX 27B or Qwen 3.8 27B model on the Dell Pro Max) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 550.8000000000002 Td (with GB10 \(128 GB unified memory\) extracts and organizes the facts. A dependency-free Python stdio MCP) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 539.4000000000002 Td (server keeps the supplied text in the local session and checks required category coverage, exact source) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 528.0000000000002 Td (quotations, task owners, and timing. These checks verify structure and provenance, not clinical meaning.) Tj ET
+0.070 0.490 0.470 rg BT /F2 9.4 Tf 48 510.60000000000025 Td (REALISTIC DEMO) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 496.60000000000025 Td (The included fictional case has a ride requested for today, while the person says they have no ride; it) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 485.2000000000003 Td (also pairs a second-floor home and a broken elevator with a walker arriving the next morning. The demo) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 473.8000000000003 Td (should identify the mismatch and ask the team to resolve it. It must not declare the person safe or) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 462.4000000000003 Td (unsafe for discharge.) Tj ET
+0.070 0.490 0.470 rg BT /F2 9.4 Tf 48 445.00000000000034 Td (PRIVACY, LIMITS, AND REVIEW) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 431.00000000000034 Td (No network service, outside model, API key, or analytics are used. The sample is synthetic. Exact quote) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 419.60000000000036 Td (checks do not prove that the model found every issue or interpreted it correctly. This is not a) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 408.2000000000004 Td (diagnosis, treatment recommendation, or discharge clearance. A qualified care team must review and) Tj ET
+0.140 0.200 0.270 rg BT /F1 8.55 Tf 48 396.8000000000004 Td (resolve all flagged items.) Tj ET
+0.07 0.23 0.29 rg 48 52 516 27 re f
+1 1 1 rg BT /F2 8.5 Tf 58 61 Td (DELL SYSTEM  |  Dell Pro Max with GB10, 128 GB unified memory) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000354 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4185
+%%EOF
